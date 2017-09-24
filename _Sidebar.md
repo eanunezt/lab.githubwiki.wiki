@@ -1,2 +1,3 @@
 ### HEADER
-![index](index.html)
+[[my internal link|index.html]]
+ <iframe src=".index.html"></iframe>
